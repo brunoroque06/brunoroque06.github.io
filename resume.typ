@@ -25,7 +25,7 @@
 }
 
 #let skeleton(width: 8em) = box(
-  baseline: 0.1em,
+  baseline: 0.15em,
   width: width,
   height: 0.9em,
   radius: radius,
