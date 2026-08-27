@@ -27,7 +27,7 @@
 #let skeleton(width: 8em) = box(
   baseline: 0.1em,
   width: width,
-  height: 0.75em,
+  height: 0.9em,
   radius: radius,
   fill: silver,
 )
@@ -274,7 +274,7 @@
     "Angular",
     "SQL",
   ))
-  v(-0.6em)
+  v(-0.8em)
   techsRow((
     linki("https://github.com/brunoroque06/dots", "Shell"),
     "Docker",
