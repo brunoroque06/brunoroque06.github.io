@@ -4,6 +4,8 @@
   text(size: size, font: "M Plus 1 Code", weight: weight)[#cnt]
 }
 
+#let radius = 0.4em
+
 #align(center, text(2em, weight: 600)[Bruno Roque])
 #v(-1.6em)
 #align(center, monospaced(size: 1.3em)[Software Engineer])
@@ -22,11 +24,19 @@
   link(ref)[#disp #sym.arrow.tr]
 }
 
-#let info(img, disp, ref: none) = {
+#let skeleton(width: 8em) = box(
+  baseline: 0.1em,
+  width: width,
+  height: 0.75em,
+  radius: radius,
+  fill: silver,
+)
+
+#let info(img, disp, hide: false, ref: none) = {
   let cell = [#box(baseline: 20%, image("icons/" + img, height: 1.2em)); #h(
       0.2em,
-    ); #disp]
-  if ref != none {
+    ); #if hide { skeleton() } else { disp }]
+  if not hide and ref != none {
     cell = linki(ref, cell)
   }
   grid.cell(cell)
@@ -35,13 +45,9 @@
   columns: (50%, 50%),
   row-gutter: 0.3em,
   info("location.svg", "Zürich, Switzerland"),
-  info("mobile.svg", "(+41) 765 174 226", ref: "tel:+41-765-174-226"),
+  info("mobile.svg", "", hide: true),
 
-  info(
-    "email.svg",
-    "brunoroque06@gmail.com",
-    ref: "mailto:brunoroque06@gmail.com",
-  ),
+  info("email.svg", "", hide: true),
   info(
     "website.svg",
     "brunoroque06.github.io",
@@ -129,7 +135,7 @@
     country: "Switzerland",
     start: datetime(year: 2023, month: 3, day: 1),
     end: none,
-    desc: "...",
+    desc: skeleton(width: 16em),
   ),
   (
     title: "Senior Software Developer",
@@ -255,7 +261,7 @@
   let techsRow(techs) = {
     stack(dir: ltr, spacing: 1fr, ..techs.map(t => block(
       inset: (x: 0.3em, y: 0.4em),
-      radius: 0.4em,
+      radius: radius,
       stroke: 0.1em,
       t,
     )))
