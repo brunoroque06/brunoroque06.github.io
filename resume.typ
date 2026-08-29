@@ -145,7 +145,7 @@
     country: "Switzerland",
     start: datetime(year: 2023, month: 3, day: 1),
     end: none,
-    desc: skeleton(width: 16em),
+    desc: skeleton(width: 50%),
   ),
   (
     title: "Senior Software Developer",
