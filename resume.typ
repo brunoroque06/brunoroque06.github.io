@@ -45,9 +45,19 @@
   columns: (50%, 50%),
   row-gutter: 0.3em,
   info("location.svg", "Zürich, Switzerland"),
-  info("mobile.svg", "", hide: true),
+  info(
+    "mobile.svg",
+    "(+41) 123 456 789",
+    hide: true,
+    ref: "tel:+41-123-456-789",
+  ),
 
-  info("email.svg", "", hide: true),
+  info(
+    "email.svg",
+    "email@domain.com",
+    hide: true,
+    ref: "mailto:email@domain.com",
+  ),
   info(
     "website.svg",
     "brunoroque06.github.io",
