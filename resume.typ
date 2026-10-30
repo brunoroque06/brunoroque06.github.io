@@ -139,7 +139,7 @@
 
 #let exps = (
   (
-    title: "Senior Full Stack Engineer",
+    title: "Senior Software Engineer",
     entity: "Axpo",
     city: "Baden",
     country: "Switzerland",
