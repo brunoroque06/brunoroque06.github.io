@@ -146,7 +146,7 @@
     start: datetime(year: 2023, month: 3, day: 1),
     end: none,
     // desc: skeleton(width: 50%),
-    desc: "Built a system for bidding in electricity capacity auctions, handling trading volumes on the order of TWh/month and M€/month. Architectured and led its cloud migration. Built a Python SDK used by hundreds of internal clients. Tech: .NET (C#), Python, SQL Server, Angular, Azure DevOps, Azure, Terraform.",
+    desc: "Built a system for bidding in electricity capacity auctions, handling trading volumes on the order of TWh/month and M€/month. Architected and led its cloud migration. Built a Python SDK used by hundreds of internal clients. Tech: .NET (C#), Python, SQL Server, Angular, Azure DevOps, Azure, Terraform.",
   ),
   (
     title: "Senior Software Developer",
@@ -224,7 +224,7 @@
 
 #let devs = (
   (
-    "Application that automates clinical assessment report writing (used by my wife)",
+    "Built an application to automate clinical report writing, used by my wife",
     "https://github.com/brunoroque06/reportus/tree/main",
     none,
   ),
