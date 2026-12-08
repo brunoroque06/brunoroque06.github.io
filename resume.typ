@@ -145,7 +145,8 @@
     country: "Switzerland",
     start: datetime(year: 2023, month: 3, day: 1),
     end: none,
-    desc: skeleton(width: 50%),
+    // desc: skeleton(width: 50%),
+    desc: "Built a system for bidding in electricity capacity auctions, handling trading volumes on the order of TWh/month and M€/month. Architectured and led its cloud migration. Built a Python SDK used by hundreds of internal clients. Tech: .NET (C#), Python, SQL Server, Angular, Azure DevOps, Azure, Terraform.",
   ),
   (
     title: "Senior Software Developer",
@@ -196,7 +197,7 @@
   ),
 )
 
-#for e in exps.slice(0, 4) {
+#for e in exps.slice(0, 3) {
   stage(e.title, e.entity, e.city, e.country, e.start, e.end, desc: e.desc)
 }
 
@@ -233,7 +234,7 @@
     datetime(year: 2026, month: 11, day: 1),
   ),
   (
-    "Advanced Software Architecture - Residuality, Barry O'Reilly, Black Tulip",
+    "Advanced Software Architecture - Residuality Theory, Barry O'Reilly, Black Tulip",
     "https://www.blacktulip.se/take-action",
     datetime(year: 2026, month: 1, day: 1),
   ),
@@ -242,24 +243,24 @@
     "https://eu.badgr.com/public/assertions/8cZszPGXQVetjEsOREII4A",
     datetime(year: 2025, month: 6, day: 1),
   ),
-  // (
-  //   "Architecture Clinic, Michael Montgomery, IDesign",
-  //   "https://www.idesign.net/Clinics/Architecture-Clinic",
-  //   datetime(year: 2023, month: 9, day: 1),
-  // ),
   (
-    "Architect's and Project Design Master Class, Juval Löwy, IDesign",
+    "Architecture Clinic, Michael Montgomery, IDesign",
+    "https://www.idesign.net/Clinics/Architecture-Clinic",
+    datetime(year: 2023, month: 9, day: 1),
+  ),
+  (
+    "Architect's Master Class, Juval Löwy, IDesign",
     "https://www.idesign.net/Training/Architect-Master-Class",
     datetime(year: 2021, month: 5, day: 1),
   ),
-  (
-    "Project Design Master Class, Juval Löwy, IDesign",
-    "https://www.idesign.net/Training/Project-Design-Master-Class",
-    datetime(year: 2020, month: 3, day: 1),
-  ),
+  // (
+  //   "Project Design Master Class, Juval Löwy, IDesign",
+  //   "https://www.idesign.net/Training/Project-Design-Master-Class",
+  //   datetime(year: 2020, month: 3, day: 1),
+  // ),
 )
 
-#for d in devs.slice(0, 5) {
+#for d in devs {
   dev(..d)
 }
 
