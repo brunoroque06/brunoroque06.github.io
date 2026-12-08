@@ -228,7 +228,12 @@
     none,
   ),
   (
-    "Advanced Software Architecture - Residuality Theory, Barry O'Reilly",
+    "Modern Solution Architecture, Barry O'Reilly, Black Tulip",
+    "https://www.blacktulip.se/take-action",
+    datetime(year: 2026, month: 11, day: 1),
+  ),
+  (
+    "Advanced Software Architecture - Residuality, Barry O'Reilly, Black Tulip",
     "https://www.blacktulip.se/take-action",
     datetime(year: 2026, month: 1, day: 1),
   ),
@@ -237,11 +242,11 @@
     "https://eu.badgr.com/public/assertions/8cZszPGXQVetjEsOREII4A",
     datetime(year: 2025, month: 6, day: 1),
   ),
-  (
-    "Architecture Clinic, Michael Montgomery, IDesign",
-    "https://www.idesign.net/Clinics/Architecture-Clinic",
-    datetime(year: 2023, month: 9, day: 1),
-  ),
+  // (
+  //   "Architecture Clinic, Michael Montgomery, IDesign",
+  //   "https://www.idesign.net/Clinics/Architecture-Clinic",
+  //   datetime(year: 2023, month: 9, day: 1),
+  // ),
   (
     "Architect's and Project Design Master Class, Juval Löwy, IDesign",
     "https://www.idesign.net/Training/Architect-Master-Class",
